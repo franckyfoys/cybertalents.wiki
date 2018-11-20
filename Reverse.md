@@ -1,4 +1,4 @@
-Pure Luck !
+# Pure Luck !
 
 Je commence par faire un `file`
 pure-luck.out: ELF 32-bit LSB executable, Intel 80386, version 1 (GNU/Linux), statically linked, no section header
@@ -9,7 +9,9 @@ en refaisant un `binwalk` je vois beaucoup plus de data.
 
 Je le lance avec radare2
 `r2 pureluck.out`
+
 aaa
+
 pdf
 
 
